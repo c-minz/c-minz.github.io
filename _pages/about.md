@@ -35,7 +35,9 @@ My research work is on
 
 I received my PhD from the University of York, UK in July 2022, where I worked on problems of classical and quantum field theory on causal sets.
 Many of my research projects involve numerical methods.
-The source code of these projects and further developments are available through my [repositories](/repositories/).
+The source code of some published project results and further code developments are available through my [repositories](/repositories/).
+
+This website also includes pages with [information on my projects](/projects/), a [list of my publications](/publications/) and a [list of my activities](/activities/) including given talks and seminars, contributing to conferences and organised events.
 
 <div class="row mt-4">
   <div class="col-sm mt-4 mt-md-0">
@@ -52,8 +54,8 @@ The source code of these projects and further developments are available through
   </div>
 </div>
 
-[Information on my projects](/projects/), a [list of my publications](/publications/) and a [list of my activities like talks and conferences](/activities/) are on separate pages.
-Here are direct links to some tools that I developed for partial orders and causal sets:
+## Quick links
 
-- The [LaTeX package 'causets'](https://ctan.org/pkg/causets): draw Hasse diagrams in LaTeX documents.
-- The ['PrOSET' editor](/assets/html/proset-editor.html): an online visualisation tool for partially ordered sets (posets).
+- ['PrOSET' editor](/assets/html/proset-editor.html): an online visualisation tool for partially ordered sets (posets)
+- [LaTeX package 'causets' on CTAN](https://ctan.org/pkg/causets): draw Hasse diagrams in LaTeX documents.
+- [Research requests and requests for an arXiv endorsement](/requests)

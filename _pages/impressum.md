@@ -3,7 +3,7 @@ layout: page
 title: Impressum
 permalink: /impressum.html
 nav: false
-nav_order: 6
+nav_order: 7
 ---
 
 The person responsible for the website is Christoph Minz.
